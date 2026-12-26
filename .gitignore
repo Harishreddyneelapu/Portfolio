@@ -45,3 +45,8 @@ next-env.d.ts
 /.claude/
 /.cursor/
 /.devin/
+
+# brag video output
+/brag-output/
+/brag-output-*/
+/.agents/skills/brag/
