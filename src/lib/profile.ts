@@ -130,7 +130,7 @@ export const profile = {
     {
       name: "PACIFY – Healthcare App (PWA)",
       tagline:
-        "Healthcare platform serving 100K+ families with 24/7 maternal and pediatric virtual care.",
+        "Healthcare PWA serving 100K+ families with 24/7 maternal and pediatric virtual care over bilingual video and audio consultations.",
       highlights: [
         "Implemented secure payment integrations and insurance renewal workflows.",
         "Delivered bilingual (English and Spanish) experiences across video and audio consultations.",
@@ -186,6 +186,24 @@ export const profile = {
         "Vitest",
         "Vercel",
       ],
+    },
+    {
+      name: "PORTFOLIO – Personal Website",
+      tagline:
+        "This site: a single-page portfolio on Next.js 16 and React 19, with all content driven from one typed profile file.",
+      highlights: [
+        "Built on Next.js 16, React 19, TypeScript and Tailwind CSS v4 with the React Compiler enabled, keeping every section's content in one typed data file.",
+        "Replaced the motion library with a lightweight IntersectionObserver scroll reveal and canvas-drawn hero and project covers that follow the light and dark theme and respect reduced-motion preferences.",
+        "Added JSON-LD structured data, generated Open Graph and Twitter images, sitemap, robots and canonical URLs, plus security headers and Vercel Analytics.",
+      ],
+      tech: [
+        "React 19",
+        "React Compiler",
+        "Canvas API",
+        "JSON-LD",
+        "Vercel Analytics",
+      ],
+      url: "https://www.harishreddyneelapu.in/",
     },
   ] satisfies Project[],
   education: {
