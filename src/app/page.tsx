@@ -108,25 +108,7 @@ export default function Home() {
               and now build high-performance, accessible web applications and
               RAG pipelines with spec-driven development.
             </p>
-            <p className="text-zinc-600 dark:text-zinc-400">
-              Recently, I’ve built RAG pipelines with LangChain and OpenAI, a
-              60+ route AI collaboration platform, secure healthcare payment
-              flows, and a 65+ block CMS-driven corporate site.
-            </p>
           </div>
-          <ul className="mt-10 grid gap-3 text-sm text-zinc-700 dark:text-zinc-300 sm:grid-cols-2">
-            {[
-              "Accessible, WCAG-aligned UI backed by automated testing",
-              "Performance through Lighthouse-driven practices",
-              "Reusable component libraries and design-system consistency",
-              "Type-safe, scalable delivery from healthcare to AI tools",
-            ].map((t) => (
-              <li key={t} className="flex gap-3">
-                <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-accent" aria-hidden />
-                <span>{t}</span>
-              </li>
-            ))}
-          </ul>
         </Section>
 
         <Section id="experience" index={2} title="Experience">
