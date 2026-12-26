@@ -108,9 +108,9 @@ export const profile = {
   ] satisfies Experience[],
   projects: [
     {
-      name: "PEOPLESTART – Employee Onboarding Portal",
+      name: "PEOPLESTART – Cross-Team Starter Hub",
       tagline:
-        "Role-based onboarding portal where new starters, managers, IT and HR work through one shared checklist, built spec-first.",
+        "New starters, managers, IT and HR share one day-one checklist, each with their own view, built spec-first and fully traced.",
       highlights: [
         "Built a full-stack onboarding portal on Next.js 16, React 19, TypeScript, Prisma and PostgreSQL, with role-based views for employees, managers, IT and HR (checklists, document review, profiles, resources and dashboards).",
         "Drove the project with spec-driven development: 7 approved feature specs with 138 functional requirements and 259 testable acceptance criteria, plus contracts for every shared component, with each change going through a versioned update protocol.",
