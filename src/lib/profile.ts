@@ -12,6 +12,7 @@ export type Project = {
   tagline: string;
   highlights: string[];
   tech: string[];
+  url?: string;
 };
 
 export type Article = {
@@ -55,6 +56,7 @@ export const profile = {
       "Next.js",
       "Node.js",
       "Tailwind CSS",
+      "Zod",
     ],
     aiAndDataEngineering: [
       "LLM Applications",
@@ -69,6 +71,7 @@ export const profile = {
       "Prisma",
       "GraphQL",
       "Zustand",
+      "Neon",
     ],
     toolsAndWorkflows: [
       "Cursor",
@@ -78,6 +81,11 @@ export const profile = {
       "Radix UI",
       "Vercel",
       "WCAG Accessibility",
+      "Spec-Driven Development",
+      "Playwright",
+      "Vitest",
+      "Docker",
+      "shadcn/ui",
     ],
   },
   experience: [
@@ -97,6 +105,27 @@ export const profile = {
     },
   ] satisfies Experience[],
   projects: [
+    {
+      name: "PEOPLESTART – Employee Onboarding Portal",
+      tagline:
+        "Role-based onboarding portal where new starters, managers, IT and HR work through one shared checklist, built spec-first.",
+      highlights: [
+        "Built a full-stack onboarding portal on Next.js 16, React 19, TypeScript, Prisma and PostgreSQL, with role-based views for employees, managers, IT and HR (checklists, document review, profiles, resources and dashboards).",
+        "Drove the project with spec-driven development: 7 approved feature specs with 138 functional requirements and 259 testable acceptance criteria, plus contracts for every shared component, with each change going through a versioned update protocol.",
+        "Enforced server-side authorization through a data access layer that reads roles from the database, with one Zod schema per input shared by forms and Server Actions.",
+        "Mapped every test to an acceptance criterion across unit, integration (real PostgreSQL), Storybook accessibility (light and dark) and Playwright end-to-end suites, tracked in a traceability matrix; deployed on Vercel with Neon.",
+      ],
+      tech: [
+        "Next.js",
+        "TypeScript",
+        "Prisma",
+        "PostgreSQL",
+        "Auth.js",
+        "Playwright",
+        "Vercel",
+      ],
+      url: "https://peoplestart.vercel.app",
+    },
     {
       name: "PACIFY – Healthcare App (PWA)",
       tagline:

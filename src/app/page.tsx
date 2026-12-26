@@ -176,6 +176,18 @@ export default function Home() {
                         <Badge key={t}>{t}</Badge>
                       ))}
                     </div>
+                    {p.url ? (
+                      <a
+                        href={p.url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="mt-5 inline-flex items-center gap-1.5 self-start font-mono text-xs uppercase tracking-wider text-zinc-700 underline-offset-4 transition-colors hover:text-accent hover:underline dark:text-zinc-300"
+                      >
+                        Live site
+                        <span aria-hidden>↗</span>
+                        <span className="sr-only">(opens in a new tab)</span>
+                      </a>
+                    ) : null}
                   </div>
                 </article>
               </StaggerItem>
