@@ -106,12 +106,11 @@ export default function Home() {
               <span className="text-accent">AI-assisted application development</span>.
               I moved into software from a mechanical engineering background,
               and now build high-performance, accessible web applications and
-              RAG pipelines.
+              RAG pipelines with spec-driven development.
             </p>
             <p className="text-zinc-600 dark:text-zinc-400">
-              Recently, I’ve built a spec-driven employee onboarding portal,
-              RAG pipelines with LangChain and OpenAI, a 60+ route AI
-              collaboration platform, secure healthcare payment
+              Recently, I’ve built RAG pipelines with LangChain and OpenAI, a
+              60+ route AI collaboration platform, secure healthcare payment
               flows, and a 65+ block CMS-driven corporate site.
             </p>
           </div>
