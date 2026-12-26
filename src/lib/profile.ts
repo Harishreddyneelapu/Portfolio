@@ -57,6 +57,7 @@ export const profile = {
       "Node.js",
       "Tailwind CSS",
       "Zod",
+      "Auth.js",
     ],
     aiAndDataEngineering: [
       "LLM Applications",
@@ -98,6 +99,7 @@ export const profile = {
       highlights: [
         "Developed scalable, accessible web applications with React, Next.js, TypeScript, GraphQL, and Tailwind CSS, delivering WCAG-aligned experiences and 90+ Lighthouse performance scores.",
         "Established AI-assisted development workflows using Cursor and Figma MCP, cutting average development time per feature from ~2 days to ~1 day (about 50%) and speeding up reusable UI implementation.",
+        "Applied spec-driven development to feature delivery, writing approved specs with functional requirements and testable acceptance criteria before implementation, and mapping each test back to a criterion for traceability.",
         "Shipped enterprise features across healthcare, AI chat, collaboration, and corporate CMS platforms.",
         "Delivered 65+ Optimizely CMS components and 20+ page templates using Storybook, GraphQL Codegen, and a reusable component architecture.",
         "Built AI-powered applications with Next.js, Express, Prisma, PostgreSQL, LangChain, and OpenAI, implementing RAG pipelines for document-based question answering.",
